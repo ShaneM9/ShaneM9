@@ -1,4 +1,4 @@
-![image alt](https://github.com/ShaneM9/ShaneM9/blob/0bf236af5b47ca625ae66b94ca6364b7c0dbbae8/backdrop.png)
+![image alt](https://github.com/ShaneM9/ShaneM9/blob/0bf236af5b47ca625ae66b94ca6364b7c0dbbae8/RPD.png)
 
 # About Me:
 🔭 Currently working on business process automation and database solutions<br>
